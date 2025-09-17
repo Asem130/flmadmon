@@ -28,8 +28,7 @@
 
 <table style="width: 100%; border-collapse: collapse; text-align: center;">
 <tr>
-<td><img src="assets/screenshots/01_home.png" width="400" style="border:1px solid #ddd;border-radius:4px;" alt="Home Screen"></td>
-<td><img src="assets/screenshots/02_details.png" width="400" style="border:1px solid #ddd;border-radius:4px;" alt="Details Screen"></td>
+
 <td><img src="https://github.com/user-attachments/assets/64e7d045-4732-49ea-bf7f-df15a10af981" width="400" style="border:1px solid #ddd;border-radius:4px;" alt="View All"></td>
 </tr>
 <tr>
